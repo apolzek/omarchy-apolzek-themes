@@ -1,0 +1,35 @@
+mode = "light"
+
+# Early Mac OS X (Aqua, 10.0–10.5): pinstripe-gray windows, Aqua blue, gel highlights.
+accent = "#1e63d0"
+selection = "#b5d5ff"
+muted = "#6b6b6b"
+
+background = "#ececec"
+dark_background = "#dedede"
+darker_background = "#cacaca"
+lighter_background = "#fafafa"
+
+foreground = "#141414"
+dark_foreground = "#5a5a5a"
+light_foreground = "#2e2e2e"
+bright_foreground = "#000000"
+
+red = "#c0261e"
+yellow = "#8a6500"
+orange = "#b04a00"
+green = "#2a7a1e"
+cyan = "#00708a"
+blue = "#1e63d0"
+magenta = "#8e3aa0"
+brown = "#7a4e2a"
+
+bright_red = "#a31d16"
+bright_yellow = "#755500"
+bright_green = "#226818"
+bright_cyan = "#005f75"
+bright_blue = "#1650b0"
+bright_magenta = "#7a2e8c"
+
+hyprland_active_border = "rgba(1e63d0ff) rgba(6aa6f2ff) 90deg"
+hyprland_inactive_border = "rgba(a8a8a8ff)"

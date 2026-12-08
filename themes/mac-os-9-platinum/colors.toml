@@ -1,0 +1,36 @@
+mode = "light"
+
+# Classic Mac OS 8/9 "Platinum": light gray bevelled windows, lavender highlight,
+# periwinkle accent, and the iMac flavors (Blueberry, Strawberry, Lime, Grape, Tangerine).
+accent = "#4a4ab8"
+selection = "#ccccff"
+muted = "#5e5e5e"
+
+background = "#dddddd"
+dark_background = "#cccccc"
+darker_background = "#bbbbbb"
+lighter_background = "#eeeeee"
+
+foreground = "#000000"
+dark_foreground = "#444444"
+light_foreground = "#222222"
+bright_foreground = "#000000"
+
+red = "#b0123a"
+yellow = "#7a5c00"
+orange = "#a84500"
+green = "#2a6e10"
+cyan = "#006a80"
+blue = "#3333aa"
+magenta = "#6a2aa8"
+brown = "#6e4a2a"
+
+bright_red = "#96102f"
+bright_yellow = "#674d00"
+bright_green = "#225c0c"
+bright_cyan = "#005a6c"
+bright_blue = "#262690"
+bright_magenta = "#5a2090"
+
+hyprland_active_border = "rgba(4a4ab8ff)"
+hyprland_inactive_border = "rgba(999999ff)"

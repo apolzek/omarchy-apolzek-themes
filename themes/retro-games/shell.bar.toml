@@ -1,0 +1,7 @@
+background = "#0e0e16"
+background-alpha = 1.0
+text = "#f0ead6"
+active = "#e4443a"
+scale-with-font = true
+size-horizontal = 30
+size-vertical = 32
